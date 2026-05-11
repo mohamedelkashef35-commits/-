@@ -1,0 +1,89 @@
+.hero-section{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:1}
+.hero-overlay{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(212,168,90,0.05) 0%,rgba(0,0,0,0.95) 70%)}
+.hero-content{position:relative;z-index:2;padding:2rem;opacity:0;transform:translateY(30px);transition:all 1.5s ease}
+.hero-content.visible{opacity:1;transform:translateY(0)}
+.hero-bismillah{font-family:'Amiri',serif;font-size:1.2rem;color:#D4A85A;margin-bottom:2rem;opacity:0.8}
+.hero-title{font-family:'El Messiri',sans-serif;font-size:clamp(1.5rem,5vw,2.8rem);color:#fff;margin-bottom:1.5rem;line-height:1.8}
+.hero-subtitle{font-size:1rem;color:rgba(255,255,255,0.6);margin-bottom:3rem}
+.open-btn{background:linear-gradient(135deg,#D4A85A,#b8860b);color:#000;border:none;padding:1rem 3rem;font-size:1.1rem;font-family:'Cairo',sans-serif;font-weight:700;border-radius:50px;cursor:pointer;position:relative;overflow:hidden;transition:all 0.4s ease;box-shadow:0 0 30px rgba(212,168,90,0.3)}
+.open-btn:hover{transform:scale(1.05);box-shadow:0 0 50px rgba(212,168,90,0.5)}
+.open-btn::after{content:'';position:absolute;inset:0;background:linear-gradient(45deg,transparent,rgba(255,255,255,0.3),transparent);transform:translateX(-100%);transition:0.6s}
+.open-btn:hover::after{transform:translateX(100%)}
+
+/* Main Content - Hidden until opened */
+.main-content{display:none;opacity:0;transition:opacity 1s ease}
+.main-content.visible{display:block;opacity:1}
+
+/* Couple Section */
+.couple-section{position:relative;width:100%;padding:6rem 2rem;text-align:center;overflow:hidden;background-image:url(../img/WhatsApp\ Image\ 2026-05-10\ at\ 9.59.08\ AM.jpeg);background-size:cover;background-position:center;background-repeat:no-repeat;border-radius:20px;box-shadow:0 0 40px rgba(231, 151, 13, 0.5);background-color: rgba(0,0,0,0.95);}
+.couple-section::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,rgba(212,168,90,0.08),transparent 60%)}
+.couple-bismillah{font-family:'Amiri',serif;font-size:1.4rem;color:#efefef;margin-bottom:2rem}
+.couple-names{font-family:'El Messiri',sans-serif;font-size:clamp(2.5rem,8vw,5rem);color:#D4A85A;margin-bottom:1rem;text-shadow:0 0 40px rgba(212,168,90,0.4)}
+.couple-ampersand{display:inline-block;margin:0 1rem;font-size:clamp(1.5rem,5vw,3rem);color:#ffffff;opacity:0.5}
+.couple-quote{font-family:'Amiri',serif;font-size:1.1rem;color:rgba(255, 255, 255, 0.8);margin-top:1.5rem;font-style:italic}
+.couple-date{font-family:'El Messiri',sans-serif;font-size:1.4rem;color:#D4A85A;margin-top:2rem;padding:1rem 2rem;border:1px solid rgba(212,168,90,0.3);display:inline-block;border-radius:10px}
+.scroll-arrow{margin-top:3rem;animation:bounce 2s infinite}
+.scroll-arrow svg{width:30px;height:30px;stroke:#D4A85A}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+
+/* Love Story Section */
+.story-section{padding:5rem 2rem;max-width:800px;margin:0 auto}
+.story-section h2{font-family:'El Messiri',sans-serif;font-size:2rem;color:#D4A85A;text-align:center;margin-bottom:3rem}
+.story-item{opacity:0;transform:translateY(40px);transition:all 0.8s ease;margin-bottom:3rem;padding:2rem;border-right:3px solid rgba(212,168,90,0.4);position:relative}
+.story-item.visible{opacity:1;transform:translateY(0)}
+.story-item::before{content:'✦';position:absolute;right:-12px;top:2rem;color:#D4A85A;font-size:1.2rem}
+.story-item p{font-size:1.1rem;line-height:2;color:rgba(255,255,255,0.85)}
+
+/* Countdown Section */
+.countdown-section{padding:5rem 2rem;text-align:center}
+.countdown-section h2{font-family:'El Messiri',sans-serif;font-size:2rem;color:#D4A85A;margin-bottom:3rem}
+.countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:600px;margin:0 auto}
+.countdown-item{background:rgba(212,168,90,0.05);backdrop-filter:blur(10px);border:1px solid rgba(212,168,90,0.2);border-radius:15px;padding:1.5rem 1rem;transition:all 0.3s ease}
+.countdown-item.glow{box-shadow:0 0 25px rgba(212,168,90,0.3)}
+.countdown-number{font-family:'El Messiri',sans-serif;font-size:clamp(2rem,6vw,3.5rem);color:#D4A85A;display:block}
+.countdown-label{font-size:0.85rem;color:rgba(255,255,255,0.6);margin-top:0.5rem}
+
+/* Details Section */
+.details-section{padding:5rem 2rem}
+.details-section h2{font-family:'El Messiri',sans-serif;font-size:2rem;color:#D4A85A;text-align:center;margin-bottom:3rem}
+.details-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;max-width:900px;margin:0 auto}
+.detail-card{background:rgba(255,255,255,0.03);backdrop-filter:blur(10px);border:1px solid rgba(212,168,90,0.15);border-radius:15px;padding:2rem;text-align:center;transition:all 0.4s ease}
+.detail-card:hover{border-color:rgba(212,168,90,0.5);transform:translateY(-5px);box-shadow:0 10px 40px rgba(212,168,90,0.1)}
+.detail-icon{font-size:2rem;margin-bottom:1rem}
+.detail-label{font-size:0.9rem;color:rgba(255,255,255,0.5);margin-bottom:0.5rem}
+.detail-value{font-family:'El Messiri',sans-serif;font-size:1.2rem;color:#fff}
+.maps-btn{display:inline-block;margin-top:2rem;background:transparent;border:1px solid #D4A85A;color:#D4A85A;padding:0.8rem 2rem;border-radius:50px;text-decoration:none;font-family:'Cairo',sans-serif;transition:all 0.3s ease}
+.maps-btn:hover{background:#D4A85A;color:#000}
+
+/* Map Section */
+.map-section{padding:3rem 2rem;text-align:center}
+.map-container{max-width:800px;margin:0 auto;border-radius:15px;overflow:hidden;border:1px solid rgba(212,168,90,0.2);height:300px;background:rgba(255,255,255,0.03);display:flex;align-items:center;justify-content:center}
+.map-placeholder{color:rgba(255,255,255,0.5);font-size:1rem}
+
+/* Message Section */
+.message-section{padding:5rem 2rem;text-align:center}
+.message-box{max-width:700px;margin:0 auto;padding:3rem;background:rgba(212,168,90,0.03);border:1px solid rgba(212,168,90,0.2);border-radius:20px;backdrop-filter:blur(10px)}
+.message-box p{font-family:'Amiri',serif;font-size:1.4rem;line-height:2.2;color:rgba(255,255,255,0.9)}
+
+/* Footer */
+.site-footer{padding:3rem 2rem;text-align:center;border-top:1px solid rgba(212,168,90,0.1)}
+.footer-names{font-family:'El Messiri',sans-serif;font-size:1.5rem;color:#D4A85A;margin-bottom:1rem}
+.footer-love{font-size:0.9rem;color:rgba(255,255,255,0.5)}
+
+/* Music Button */
+.music-btn{position:fixed;bottom:2rem;left:2rem;z-index:100;width:50px;height:50px;border-radius:50%;background:rgba(212,168,90,0.2);border:1px solid rgba(212,168,90,0.4);color:#D4A85A;font-size:1.2rem;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(10px);transition:all 0.3s ease}
+.music-btn:hover{background:rgba(212,168,90,0.4)}
+.music-btn.playing{animation:pulse-music 2s infinite}
+@keyframes pulse-music{0%,100%{box-shadow:0 0 0 0 rgba(212,168,90,0.4)}50%{box-shadow:0 0 0 10px rgba(212,168,90,0)}}
+
+/* Scroll animations */
+.fade-in{opacity:0;transform:translateY(30px);transition:all 0.8s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+
+/* Divider */
+.section-divider{width:60px;height:2px;background:linear-gradient(90deg,transparent,#D4A85A,transparent);margin:0 auto 3rem}
+
+@media(max-width:600px){
+  .countdown-grid{grid-template-columns:repeat(2,1fr)}
+  .details-grid{grid-template-columns:1fr}
+}

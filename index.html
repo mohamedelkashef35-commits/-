@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دعوة زفاف طه &amp; زينب</title>
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&amp;family=Cairo:wght@300;400;600;700&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./CSS/stayle.css">
+  <style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;width:100%;overflow-x:hidden;font-family:'Cairo',sans-serif;background:#000;color:#fff}
+.app-wrapper{width:100%;height:100%;overflow-y:auto;overflow-x:hidden;scroll-behavior:smooth}
+
+/* Particles Canvas */
+#particles-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0}
+
+/* Hero Section */
+</style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body>
+  <div class="app-wrapper" id="appWrapper">
+   <!-- Particles -->
+   <canvas id="particles-canvas"></canvas><!-- Hero Section -->
+   <section class="hero-section" id="heroSection">
+    <div class="hero-overlay"></div>
+    <div class="hero-content" id="heroContent">
+     <p class="hero-bismillah">﷽</p>
+     <h1 class="hero-title" id="heroTitle">نتشرف بدعوتكم لحضور<br>
+       حفل زفافنا</h1>
+     <p class="hero-subtitle">اضغط لفتح الدعوة</p><button class="open-btn" id="openBtn">افتح الدعوة</button>
+    </div>
+   </section><!-- Main Content -->
+   <div class="main-content" id="mainContent">
+    <!-- Couple Section -->
+    <section class="couple-section fade-in ">
+     <p class="couple-bismillah">بسم الله الرحمن الرحيم</p>
+     <h2 class="couple-names"><span id="groomName">طه</span><span class="couple-ampersand">&amp;</span><span id="brideName">زينب</span></h2>
+     <p class="couple-quote">حب لا ينتهي وبداية لقصة عمر</p>
+     <div class="couple-date" id="coupleDate">
+      الجمعة ٢٩ مايو ٢٠٢٦
+     </div>
+     <div class="scroll-arrow">
+      <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7" />
+      </svg>
+     </div>
+    </section><!-- Love Story -->
+    <section class="story-section">
+     <h2>قصتنا</h2>
+     <div class="section-divider"></div>
+     <div class="story-item">
+      <p>القصة كلها بدأت بنظرة صدفة ورضا رب العالمين...</p>
+     </div>
+     <div class="story-item">
+      <p>لحظة حسّت قلوبنا فيها بأمان الدنيا كله.</p>
+     </div>
+     <div class="story-item">
+      <p>واتفقنا نكمل المشوار ونبني حياة أحلى مع بعض.</p>
+     </div>
+     <div class="story-item">
+      <p>والنهاردة.. فرحتنا مش هتكمل غير بيكم وسطينا.</p>
+     </div>
+     <section class="countdown-section fade-in">
+     <h2>العد التنازلي</h2>
+     <div class="section-divider"></div>
+     <div class="countdown-grid">
+      <div class="countdown-item"><span class="countdown-number" id="cDays">00</span><span class="countdown-label">يوم</span>
+      </div>
+      <div class="countdown-item"><span class="countdown-number" id="cHours">00</span><span class="countdown-label">ساعة</span>
+      </div>
+      <div class="countdown-item"><span class="countdown-number" id="cMins">00</span><span class="countdown-label">دقيقة</span>
+      </div>
+      <div class="countdown-item"><span class="countdown-number" id="cSecs">00</span><span class="countdown-label">ثانية</span>
+      </div>
+     </div>
+    </section><!-- Details -->
+    </section><!-- Countdown -->
+    <section class="details-section fade-in">
+     <h2>تفاصيل الحفل</h2>
+     <div class="section-divider"></div>
+     <div class="details-grid">
+      <div class="detail-card">
+       <div class="detail-icon">
+        📅
+       </div>
+       <div class="detail-label">
+        اليوم
+       </div>
+       <div class="detail-value">
+        الجمعة
+       </div>
+      </div>
+      <div class="detail-card">
+       <div class="detail-icon">
+        🗓️
+       </div>
+       <div class="detail-label">
+        التاريخ
+       </div>
+       <div class="detail-value" id="detailDate">
+        ٢٩ مايو ٢٠٢٦
+       </div>
+      </div>
+      <div class="detail-card">
+       <div class="detail-icon">
+        🕖
+       </div>
+       <div class="detail-label">
+        الوقت
+       </div>
+       <div class="detail-value" id="detailTime">
+        الساعة ٧ مساءً
+       </div>
+      </div>
+      <div class="detail-card">
+       <div class="detail-icon">
+        📍
+       </div>
+       <div class="detail-label">
+        المكان
+       </div>
+       <div class="detail-value" id="detailVenue">
+        قاعة طوبيا 
+       </div>
+      </div>
+     </div>
+     <div style="text-align:center;margin-top:2rem">
+                     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3586.542531247029!2d32.310014325816!3d25.98303959942606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1448d9b3d5bcb089%3A0xf2500cbbce9c5b34!2z2YLYsdmK2Kkg2LfZiNio2YrYpyDYp9mE2LPZitin2K3Zitip!5e0!3m2!1sar!2seg!4v1778433705855!5m2!1sar!2seg" target="_blank" rel="noopener noreferrer" class="maps-btn">📍 فتح الموقع على الخريطة</a>
+
+     </div>
+    </section><!-- Map -->
+    <section class="map-section fade-in">
+     <div class="map-container ml-3">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3586.542531247029!2d32.310014325816!3d25.98303959942606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1448d9b3d5bcb089%3A0xf2500cbbce9c5b34!2z2YLYsdmK2Kkg2LfZiNio2YrYpyDYp9mE2LPZitin2K3Zitip!5e0!3m2!1sar!2seg!4v1778433705855!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></a>
+     </div>
+           <p class="map-placeholder">🗺️ اضغط على زر الخريطة أعلاه لعرض الموقع</p>
+
+    </section><!-- Message -->
+    <section class="message-section fade-in">
+     <div class="message-box">
+      <p>وجودكم معانا هو أجمل هدية، وفرحتنا تكمل بيكم. ✨</p>
+     </div>
+    </section><!-- Footer -->
+    <footer class="site-footer">
+     <p class="footer-names"><span id="footerGroom">طه</span> &amp; <span id="footerBride">زينب</span></p>
+     <p class="footer-love"> صُممت بكل حب ❤️
+        Mohamed elkashef
+     </p>
+    </footer>
+   </div><!-- Music Button -->
+   <audio controls id="music-btn" class="music-btn" loop hidden>
+    <source src="./img/WhatsApp Audio 2026-05-10 at 9.57.48 AM.mp4" type="audio/mpeg" >
+   </audio>
+    <button class="music-btn" id="musicBtn" title="تشغيل/إيقاف الموسيقى">♪</button>
+  </div>
+  <script>
+// ===== إعدادات الدعوة =====
+const config = {
+  groom_name: 'طه',
+  bride_name: 'زينب',
+  wedding_date_text: 'الجمعة ٢٩ مايو ٢٠٢٦',
+  venue_name: 'قاعة طوبيا',
+  wedding_time: 'الساعة ٧ مساءً'
+};
+
+// تطبيق البيانات على الصفحة
+function initializeData() {
+  document.getElementById('groomName').textContent = config.groom_name;
+  document.getElementById('brideName').textContent = config.bride_name;
+  document.getElementById('footerGroom').textContent = config.groom_name;
+  document.getElementById('footerBride').textContent = config.bride_name;
+  document.getElementById('coupleDate').textContent = config.wedding_date_text;
+  document.getElementById('detailDate').textContent = config.wedding_date_text.replace('الجمعة ', '');
+  document.getElementById('detailTime').textContent = config.wedding_time;
+  document.getElementById('detailAddress').textContent = config.venue_address;
+}
+
+// ===== رسم الجسيمات المتحركة =====
+const canvas = document.getElementById('particles-canvas');
+const ctx = canvas.getContext('2d');
+let particles = [];
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+// إنشاء الجسيمات
+for (let i = 0; i < 60; i++) {
+  particles.push({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    r: Math.random() * 2 + 0.5,
+    dx: (Math.random() - 0.5) * 0.3,
+    dy: (Math.random() - 0.5) * 0.3,
+    a: Math.random() * 0.5 + 0.2
+  });
+}
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => {
+    p.x += p.dx;
+    p.y += p.dy;
+    if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+    if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(212,168,90,${p.a})`;
+    ctx.fill();
+  });
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+// ===== تأثيرات الـ Hero Section =====
+setTimeout(() => {
+  document.getElementById('heroContent').classList.add('visible');
+}, 300);
+
+// ===== فتح الدعوة والموسيقى =====
+let audioCtx, gainNode, musicPlaying = false;
+
+document.getElementById('openBtn').addEventListener('click', () => {
+  const main = document.getElementById('mainContent');
+  main.style.display = 'block';
+  setTimeout(() => {
+    main.style.opacity = '1';
+  }, 50);
+  document.getElementById('heroSection').style.display = 'none';
+  startMusic();
+});
+const song = document.getElementById("music-btn");
+  const btn = document.getElementById("openBtn");
+
+  btn.addEventListener("click", () => {
+    if (song.paused) {
+      song.play();
+      btn.innerText = "إيقاف الأغنية";
+    } else {
+      song.pause();
+      btn.innerText = "تشغيل الأغنية";
+    }});
+
+
+
+// ===== العد التنازلي =====
+const weddingDate = new Date('2026-05-29T19:19:00');
+
+function updateCountdown() {
+  const now = new Date();
+  const diff = weddingDate - now;
+  if (diff <= 0) return;
+
+  const days = Math.floor(diff / 86400000);
+  const hours = Math.floor((diff % 86400000) / 3600000);
+  const mins = Math.floor((diff % 3600000) / 60000);
+  const secs = Math.floor((diff % 60000) / 1000);
+
+  const elements = [
+    ['cDays', days],
+    ['cHours', hours],
+    ['cMins', mins],
+    ['cSecs', secs]
+  ];
+
+  elements.forEach(([id, val]) => {
+    const el = document.getElementById(id);
+    const newVal = String(val).padStart(2, '0');
+    if (el.textContent !== newVal) {
+      el.textContent = newVal;
+      el.parentElement.classList.add('glow');
+      setTimeout(() => el.parentElement.classList.remove('glow'), 500);
+    }
+  });
+}
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+// ===== Scroll Reveal Animation =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.2 });
+
+// مراقبة العناصر
+document.querySelectorAll('.fade-in, .story-item').forEach(el => {
+  observer.observe(el);
+});
+
+// ===== تهيئة الصفحة =====
+window.addEventListener('DOMContentLoaded', initializeData);
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initializeData);
+} else {
+  initializeData();
+}
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f9a879d12f5ee97',t:'MTc3ODQzMjczNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
